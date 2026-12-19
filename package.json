@@ -9,12 +9,12 @@
   "dependencies": {
     "cheerio": "1.2.0",
     "sanitize-filename": "1.6.5",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
-    "eslint": "10.15.0",
-    "eslint-config-porcupine": "0.4.2",
+    "@types/node": "24.19.4",
+    "eslint": "10.16.0",
+    "eslint-config-porcupine": "0.4.3",
     "prettier": "3.10.1",
     "prettier-plugin-jsdoc": "1.8.1",
     "typescript": "6.0.3"
